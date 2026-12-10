@@ -94,6 +94,24 @@ The development environment and initial repository
 structure are being established. RAG components have
 not yet been implemented.
 
+## Team and Responsibilities
+
+### Pradeepti — Member A
+
+**Role:** Retrieval & Search Engineer
+
+Responsibilities:
+
+- Document ingestion and preprocessing
+- Document chunking and metadata management
+- Dense retrieval using sentence embeddings and ChromaDB
+- Sparse retrieval using BM25
+- Reciprocal Rank Fusion (RRF)
+- Cross-encoder reranking
+- Retrieval evaluation
+- FastAPI retrieval endpoints
+- Docker-based deployment
+
 ## Documentation
 
 - [Project State](PROJECT_STATE.md)
